@@ -10,7 +10,8 @@ Move records contain start and landing squares.
 They also contain the captured mask.
 
 Search uses iterative deepening.
-The depth limit is fixed before a move starts.
+The depth limit is fixed before a move
+starts.
 A node bank limits the complete trial.
 No branch reads a wall clock.
 
